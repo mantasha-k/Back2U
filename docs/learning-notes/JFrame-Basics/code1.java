@@ -25,11 +25,11 @@ public class code1 {
         //frame.setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
 
         frame.setLocationRelativeTo(null);//Sets the position of the window relative to another component.....here we have passed null that means there is no reference component, so Java centres the window on the screen
-
-        frame.setVisible(true);
         
         JPanel panel = new JPanel();//Container for organising components
         frame.add(panel); 
+
+        frame.setVisible(true);
     }
 }
 
