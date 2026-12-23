@@ -6,22 +6,19 @@ Back2U/
 │   └── learning-notes/
 │       └── JFrame-Basics/
 ├── screenshots/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── com/
-│   │   │       └── back2u/
-│   │   │           ├── exception/
-│   │   │           ├── model/
-│   │   │           ├── repository/
-│   │   │           ├── service/
-│   │   │           ├── ui/
-│   │   │           └── util/
-│   │   └── resources/
-│   └── test/
-│       └── java/
-├── .gitignore
-├── pom.xml
-└── README.md
+└── src/
+    ├── main/
+    │   ├── java/
+    │   │   └── com/
+    │   │       └── back2u/
+    │   │           ├── exception/
+    │   │           ├── model/
+    │   │           ├── repository/
+    │   │           ├── service/
+    │   │           ├── ui/
+    │   │           └── util/
+    │   └── resources/
+    └── test/
+        └── java/
 ```
 

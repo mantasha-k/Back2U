@@ -7,6 +7,9 @@ import javax.swing.JPanel;
 import com.back2u.model.Item;
 import com.back2u.model.Report;
 
+import com.back2u.model.Claim;
+import com.back2u.model.ClaimStatus;
+
 public class Main {
     public static void main(String[] args) {
 
@@ -41,6 +44,19 @@ public class Main {
 
         System.out.println(r.getLocation());
         System.out.println(i.getItemId());
+
+        //session-4
+        Claim c = new Claim(
+        301,
+        101,
+        "Meera",
+        "I can identify the wallet's contents",
+        ClaimStatus.PENDING);
+
+        System.out.println(c);
+
+        c.setClaimStatus(ClaimStatus.APPROVED);
+        System.out.println(c.getClaimStatus());
         
         frame.setVisible(true);
     }    

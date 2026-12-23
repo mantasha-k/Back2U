@@ -12,6 +12,9 @@
 
 ## Session 03 – Model Classes
 - Created Report.java and Item.java.
-- Practised constructors, getters and setters.
-- Understood access modifiers and packages.
-- Implemented toString().
+- Implemented constructors, getters, setters, toString
+
+## Session 04 – Claim Model
+- Created the `Claim` class with constructor, getters, setters, and `toString()`.
+- Added `ClaimStatus` enum (`PENDING`, `APPROVED`, `REJECTED`).
+- Tested object creation and status updates in `Main.java`.
